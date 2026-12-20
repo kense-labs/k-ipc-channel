@@ -1,6 +1,6 @@
 # k-ipc-channel
 
-K1115 · 多路子进程通道 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1115 · 多路子进程通道 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 多路子进程通信通道管理器，分配唯一子通道 ID 并在子进程退出或通道表满时拒绝新建。
 
@@ -11,7 +11,7 @@ K1115 · 多路子进程通道 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ipc_channel;`：
 
 ```sh
-k add kense-labs/k-ipc-channel --version "^0.1.0"
+k add kense-labs/k-ipc-channel --version "^0.1.1"
 k lock
 k audit
 ```

@@ -1,0 +1,8 @@
+{
+  "scope": "多路子进程通信通道管理器，分配唯一子通道 ID 并在子进程退出或通道表满时拒绝新建。",
+  "domain": "子进程存活状态、已开通道数 0..4 与流方向标志共 32 组通道打开校验。",
+  "mutant": [
+    "    if !m.child_alive || m.open_count >= m.max_channels {",
+    "    if m.open_count >= m.max_channels {"
+  ]
+}

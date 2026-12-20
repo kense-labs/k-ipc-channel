@@ -1,4 +1,4 @@
-namespace core;
+namespace ipc_channel_core;
 
 import std;
 

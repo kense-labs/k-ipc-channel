@@ -1,7 +1,7 @@
 namespace ipc_channel;
 
 import std;
-import .internal.core;
+import .internal.ipc_channel_core;
 
 struct ChannelMux {
     child_alive:  bool = true,
@@ -24,7 +24,7 @@ fn channel_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn open_channel(m: ChannelMux&, direction: i64) -> ChannelHandle {
-    if !core::dir_valid(direction) {
+    if !ipc_channel_core::dir_valid(direction) {
         return ChannelHandle { ok: false, rc: 1, .. };
     }
     if !m.child_alive || m.open_count >= m.max_channels {

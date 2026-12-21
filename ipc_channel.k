@@ -17,13 +17,13 @@ struct ChannelHandle {
     direction:  i64  = 0,
 }
 
-fn channel_diagnostic(rc: i64) -> const u8[:] {
+inline fn channel_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid channel direction"; }
     return "child process exited or channel limit reached";
 }
 
-fn open_channel(m: ChannelMux&, direction: i64) -> ChannelHandle {
+inline fn open_channel(m: ChannelMux&, direction: i64) -> ChannelHandle {
     if !ipc_channel_core::dir_valid(direction) {
         return ChannelHandle { ok: false, rc: 1, .. };
     }
